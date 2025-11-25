@@ -1,0 +1,14 @@
+# Project Web tĩnh mang chủ đề khám phá VIệt nam
+- Công nghệ sử dụng: HTML, Css, JavaScript, Boostrap 5, jQuery, Git, Github
+- IDE: Visual Studio Code  
+- Giới thiệu project: Giao diện cơ bản UI web rèn luyện khả năng áp dụng Boostrap 5 và jQuery
+- Chức năng chính:
+  - Bộ lọc địa điểm, món ăn và sự kiện (jQuery).
+  - Modal hiển thị chi tiết nội dung động.
+  - Form liên hệ có validate bằng jQuery.
+  - Giao diện responsive hoàn chỉnh nhờ Bootstrap 5.
+  - Tổ chức giao diện theo nhiều trang: Places, Food, Events, Contact, Sign-in, Sign-up.
+- Mục tiêu dự án:
+  - Luyện tập xây dựng web tĩnh từ đầu.
+  - Áp dụng CSS kết hợp Bootstrap vào bố cục.
+  - Hiểu và triển khai các thao tác DOM bằng jQuery.
